@@ -1,0 +1,1540 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="2026年中秋国庆马来西亚9天经济旅行方案：马六甲、仙本那、亚庇" />
+  <title>马来西亚9天经济旅行方案｜马六甲·仙本那·亚庇</title>
+
+  <style>
+    :root {
+      --navy: #102a43;
+      --blue: #167d9a;
+      --cyan: #55c6c3;
+      --sand: #f5ead7;
+      --cream: #fffaf2;
+      --orange: #f28c5b;
+      --green: #26876a;
+      --red: #cc5b5b;
+      --text: #243746;
+      --muted: #6c7c89;
+      --line: #dce8ea;
+      --white: #ffffff;
+      --shadow: 0 14px 35px rgba(16, 42, 67, 0.10);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top right, rgba(85, 198, 195, .15), transparent 28rem),
+        var(--cream);
+      font-family:
+        -apple-system, BlinkMacSystemFont, "Segoe UI",
+        "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+        Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1140px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    /* 顶部导航 */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 250, 242, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(220, 232, 234, 0.8);
+    }
+
+    .nav {
+      min-height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: .02em;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 18px;
+      font-size: 14px;
+    }
+
+    .nav-links a {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+      color: var(--white);
+      padding: 76px 0 66px;
+      background:
+        linear-gradient(125deg, rgba(16, 42, 67, .97), rgba(22, 125, 154, .90)),
+        radial-gradient(circle at 80% 20%, var(--cyan), transparent 35%);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 360px;
+      height: 360px;
+      right: -80px;
+      bottom: -180px;
+      border: 70px solid rgba(255, 255, 255, .08);
+      border-radius: 50%;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.4fr .8fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 13px;
+      background: rgba(255, 255, 255, .12);
+      border: 1px solid rgba(255, 255, 255, .22);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 18px 0 15px;
+      font-size: clamp(34px, 6vw, 64px);
+      line-height: 1.12;
+      letter-spacing: -.035em;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 0;
+      color: rgba(255, 255, 255, .84);
+      font-size: 17px;
+    }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .pill {
+      padding: 8px 13px;
+      background: rgba(255, 255, 255, .12);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .hero-card {
+      position: relative;
+      z-index: 2;
+      padding: 25px;
+      border: 1px solid rgba(255, 255, 255, .2);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, .10);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, .16);
+    }
+
+    .hero-card-label {
+      color: rgba(255, 255, 255, .7);
+      font-size: 13px;
+    }
+
+    .hero-date {
+      margin: 5px 0 14px;
+      font-size: 27px;
+      font-weight: 850;
+    }
+
+    .hero-price {
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, .18);
+    }
+
+    .hero-price strong {
+      display: block;
+      font-size: 30px;
+      color: #ffe0a8;
+    }
+
+    /* 通用 */
+    section {
+      padding: 64px 0;
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+    }
+
+    .section-kicker {
+      margin-bottom: 5px;
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 850;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin: 0 0 9px;
+      color: var(--navy);
+      font-size: clamp(27px, 4vw, 39px);
+      line-height: 1.25;
+    }
+
+    h3 {
+      color: var(--navy);
+    }
+
+    .section-head p {
+      max-width: 760px;
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .notice {
+      padding: 16px 18px;
+      border-left: 4px solid var(--orange);
+      border-radius: 12px;
+      background: #fff1e7;
+      color: #71432e;
+    }
+
+    .small {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* 概览 */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .stat {
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .stat-icon {
+      font-size: 26px;
+    }
+
+    .stat strong {
+      display: block;
+      margin-top: 9px;
+      color: var(--navy);
+      font-size: 23px;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* 路线 */
+    .route {
+      display: flex;
+      align-items: stretch;
+      overflow-x: auto;
+      padding: 8px 0 16px;
+      gap: 10px;
+    }
+
+    .route-stop {
+      min-width: 145px;
+      flex: 1;
+      padding: 18px 14px;
+      text-align: center;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--white);
+    }
+
+    .route-stop b {
+      display: block;
+      color: var(--navy);
+    }
+
+    .route-stop small {
+      color: var(--muted);
+    }
+
+    .arrow {
+      display: flex;
+      align-items: center;
+      color: var(--blue);
+      font-weight: 900;
+    }
+
+    /* 行程时间轴 */
+    .timeline {
+      position: relative;
+      display: grid;
+      gap: 18px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 25px;
+      width: 2px;
+      background: var(--line);
+    }
+
+    .day {
+      position: relative;
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 18px;
+    }
+
+    .day-number {
+      z-index: 2;
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      color: white;
+      background: var(--blue);
+      border: 5px solid var(--cream);
+      border-radius: 50%;
+      font-size: 14px;
+      font-weight: 850;
+    }
+
+    .day-card {
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 8px 24px rgba(16, 42, 67, .07);
+    }
+
+    .day-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .day-card h3 {
+      margin: 0 0 4px;
+      font-size: 20px;
+    }
+
+    .date {
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .sleep {
+      padding: 5px 10px;
+      color: var(--green);
+      background: #e9f7f2;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .day-card ul {
+      margin: 14px 0 0;
+      padding-left: 20px;
+    }
+
+    .day-card li+li {
+      margin-top: 5px;
+    }
+
+    .fare {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 6px 10px;
+      color: #824a2c;
+      background: #fff0e6;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    /* 预算 */
+    .budget-section {
+      background: #edf7f6;
+    }
+
+    .budget-layout {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 25px;
+      align-items: start;
+    }
+
+    .calculator,
+    .budget-result {
+      border: 1px solid #cee3e2;
+      border-radius: 22px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .calculator {
+      padding: 25px;
+    }
+
+    .calculator h3 {
+      margin-top: 0;
+    }
+
+    .fields {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .field {
+      padding: 13px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fbfdfd;
+    }
+
+    .field label {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .field-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .field input {
+      width: 100%;
+      min-width: 0;
+      border: 0;
+      outline: 0;
+      color: var(--navy);
+      background: transparent;
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .unit {
+      color: var(--muted);
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .budget-result {
+      position: sticky;
+      top: 88px;
+      overflow: hidden;
+    }
+
+    .result-head {
+      padding: 28px;
+      color: white;
+      background: linear-gradient(130deg, var(--navy), var(--blue));
+    }
+
+    .result-label {
+      font-size: 13px;
+      opacity: .78;
+    }
+
+    .result-total {
+      margin: 4px 0;
+      font-size: 39px;
+      font-weight: 900;
+    }
+
+    .result-body {
+      padding: 23px 28px;
+    }
+
+    .result-line {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--line);
+    }
+
+    .result-line:last-child {
+      border: 0;
+    }
+
+    .safe-budget {
+      margin-top: 18px;
+      padding: 15px;
+      color: #27664f;
+      background: #e8f6ef;
+      border-radius: 12px;
+    }
+
+    /* 省钱策略 */
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .tip {
+      padding: 21px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+    }
+
+    .tip strong {
+      display: block;
+      margin: 9px 0 6px;
+      color: var(--navy);
+      font-size: 17px;
+    }
+
+    .tip p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* 预订清单 */
+    .checklist {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .check {
+      display: flex;
+      gap: 13px;
+      padding: 17px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--white);
+    }
+
+    .check-icon {
+      flex: 0 0 auto;
+      width: 29px;
+      height: 29px;
+      display: grid;
+      place-items: center;
+      color: white;
+      background: var(--green);
+      border-radius: 50%;
+      font-size: 14px;
+      font-weight: 900;
+    }
+
+    .check b {
+      display: block;
+      color: var(--navy);
+    }
+
+    /* 页脚 */
+    footer {
+      padding: 42px 0;
+      color: rgba(255, 255, 255, .72);
+      background: var(--navy);
+      font-size: 13px;
+    }
+
+    footer h3 {
+      color: white;
+      margin-top: 0;
+    }
+
+    footer a {
+      color: #8ee0dd;
+      word-break: break-all;
+    }
+
+    .source-list {
+      padding-left: 20px;
+    }
+
+    .source-list li+li {
+      margin-top: 7px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .btn {
+      padding: 11px 16px;
+      border: 0;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 800;
+    }
+
+    .btn-primary {
+      color: white;
+      background: var(--orange);
+    }
+
+    .btn-secondary {
+      color: var(--navy);
+      background: white;
+    }
+
+    @media (max-width: 900px) {
+
+      .hero-grid,
+      .budget-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .overview-grid,
+      .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .budget-result {
+        position: static;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 54px;
+      }
+
+      .overview-grid,
+      .tips-grid,
+      .checklist,
+      .fields {
+        grid-template-columns: 1fr;
+      }
+
+      .day-card-top {
+        display: block;
+      }
+
+      .sleep {
+        display: inline-block;
+        margin-top: 9px;
+      }
+
+      .day-card {
+        padding: 18px;
+      }
+    }
+
+    @media print {
+
+      .topbar,
+      .actions,
+      .calculator {
+        display: none !important;
+      }
+
+      body {
+        background: white;
+      }
+
+      section {
+        padding: 28px 0;
+      }
+
+      .day-card,
+      .stat,
+      .tip,
+      .budget-result {
+        break-inside: avoid;
+        box-shadow: none;
+      }
+
+      .budget-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">MALAYSIA · 9 DAYS</div>
+      <nav class="nav-links">
+        <a href="#overview">方案概览</a>
+        <a href="#route">路线</a>
+        <a href="#itinerary">每日行程</a>
+        <a href="#budget">预算计算</a>
+        <a href="#booking">预订清单</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">🌙 中秋＋国庆拼假方案</span>
+          <h1>马六甲、仙本那、亚庇<br />9天经济旅行</h1>
+          <p>
+            放弃昂贵的水屋度假村，以马六甲老城、仙本那两日跳岛和
+            亚庇自助海岛为核心；只请3天假，尽量减少折返和多余航段。
+          </p>
+
+          <div class="hero-pills">
+            <span class="pill">9天8晚</span>
+            <span class="pill">请假3天</span>
+            <span class="pill">4段主要航班</span>
+            <span class="pill">2天仙本那跳岛</span>
+          </div>
+
+          <div class="actions">
+            <a class="btn btn-primary" href="#itinerary">查看每日行程</a>
+            <a class="btn btn-secondary" href="#budget">计算个人预算</a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="hero-card-label">推荐旅行日期</div>
+          <div class="hero-date">2026.09.25—10.03</div>
+          <div>周五出发 · 周六返回</div>
+
+          <div class="hero-price">
+            <span class="hero-card-label">两人同行经济预算</span>
+            <strong>约 ¥6,300—7,300 / 人</strong>
+            <small>含基础行李、住宿、跳岛和餐饮，不含购物</small>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="overview">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Overview</div>
+          <h2>方案概览</h2>
+          <p>
+            默认从广州、深圳或香港选择最低价航班出发，并按2人拼房估算。
+            如果从其他城市出发，可在预算计算器中修改国际机票价格。
+          </p>
+        </div>
+
+        <div class="overview-grid">
+          <div class="stat">
+            <div class="stat-icon">📅</div>
+            <strong>9天8晚</strong>
+            <span>9月25日至10月3日</span>
+          </div>
+
+          <div class="stat">
+            <div class="stat-icon">💼</div>
+            <strong>请假3天</strong>
+            <span>9月28日—30日</span>
+          </div>
+
+          <div class="stat">
+            <div class="stat-icon">🏨</div>
+            <strong>4个住宿点</strong>
+            <span>马六甲、机场、仙本那、亚庇</span>
+          </div>
+
+          <div class="stat">
+            <div class="stat-icon">💰</div>
+            <strong>约¥6,700</strong>
+            <span>默认参数下的人均预算</span>
+          </div>
+        </div>
+
+        <div class="notice" style="margin-top:24px">
+          <strong>为什么9月27日住机场？</strong>
+          当前9月28日吉隆坡—斗湖低价航班示例为06:00起飞。
+          提前一晚返回机场附近，比凌晨从马六甲包车便宜且可靠。
+        </div>
+      </div>
+    </section>
+
+    <section id="route" style="background:#fff">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Route</div>
+          <h2>最省折返的路线</h2>
+          <p>
+            马六甲之后直接从吉隆坡飞斗湖，仙本那结束后再飞亚庇，
+            避免“亚庇—斗湖—亚庇”的重复飞行。
+          </p>
+        </div>
+
+        <div class="route">
+          <div class="route-stop">
+            <b>广州／深圳／香港</b>
+            <small>国际航班</small>
+          </div>
+          <div class="arrow">→</div>
+
+          <div class="route-stop">
+            <b>吉隆坡机场</b>
+            <small>机场巴士</small>
+          </div>
+          <div class="arrow">→</div>
+
+          <div class="route-stop">
+            <b>马六甲</b>
+            <small>2晚</small>
+          </div>
+          <div class="arrow">→</div>
+
+          <div class="route-stop">
+            <b>斗湖</b>
+            <small>直飞约2小时50分</small>
+          </div>
+          <div class="arrow">→</div>
+
+          <div class="route-stop">
+            <b>仙本那</b>
+            <small>3晚</small>
+          </div>
+          <div class="arrow">→</div>
+
+          <div class="route-stop">
+            <b>亚庇</b>
+            <small>2晚</small>
+          </div>
+          <div class="arrow">→</div>
+
+          <div class="route-stop">
+            <b>国内</b>
+            <small>优先直飞</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="itinerary">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Itinerary</div>
+          <h2>9天详细行程</h2>
+          <p>
+            保留两个仙本那出海日，同时利用周末体验马六甲鸡场街夜市。
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="day">
+            <div class="day-number">D1</div>
+            <div class="day-card">
+              <div class="day-card-top">
+                <div>
+                  <div class="date">9月25日 · 周五</div>
+                  <h3>国内 → 吉隆坡 → 马六甲</h3>
+                </div>
+                <span class="sleep">住马六甲</span>
+              </div>
+              <ul>
+                <li>购买广州、深圳或香港直飞吉隆坡的最低价航班。</li>
+                <li>尽量选择18:00前抵达吉隆坡的航班。</li>
+                <li>从KLIA或KLIA2乘直达巴士前往Melaka Sentral。</li>
+                <li>入住鸡场街、荷兰红屋或马六甲河附近。</li>
+                <li>晚上逛鸡场街夜市，周五通常开放至午夜。</li>
+              </ul>
+              <span class="fare">机场巴士参考：RM25—35</span>
+            </div>
+          </article>
+
+          <article class="day">
+            <div class="day-number">D2</div>
+            <div class="day-card">
+              <div class="day-card-top">
+                <div>
+                  <div class="date">9月26日 · 周六</div>
+                  <h3>马六甲完整一日游</h3>
+                </div>
+                <span class="sleep">住马六甲</span>
+              </div>
+              <ul>
+                <li>早餐后步行前往荷兰红屋、基督教堂。</li>
+                <li>圣保罗山、圣地亚哥城堡、独立纪念馆。</li>
+                <li>午餐选择娘惹菜、鸡饭粒或沙爹朱律。</li>
+                <li>下午游览峇峇娘惹祖屋或郑和文化馆，二选一。</li>
+                <li>傍晚沿马六甲河散步，晚上再次逛鸡场街夜市。</li>
+              </ul>
+              <span class="fare">市区以步行为主，可节省打车费</span>
+            </div>
+          </article>
+
+          <article class="day">
+            <div class="day-number">D3</div>
+            <div class="day-card">
+              <div class="day-card-top">
+                <div>
+                  <div class="date">9月27日 · 周日</div>
+                  <h3>马六甲半日 → 吉隆坡机场</h3>
+                </div>
+                <span class="sleep">住机场附近</span>
+              </div>
+              <ul>
+                <li>上午睡到自然醒，补逛青云亭、甘榜吉宁清真寺。</li>
+                <li>午餐后返回酒店取行李。</li>
+                <li>下午乘直达巴士返回KLIA或KLIA2。</li>
+                <li>入住Sepang或KLIA2周边经济酒店。</li>
+                <li>提前在线值机，整理第二天早班机所需物品。</li>
+              </ul>
+              <span class="fare">极限省钱：不住酒店，在KLIA2短暂休息</span>
+            </div>
+          </article>
+
+          <article class="day">
+            <div class="day-number">D4</div>
+            <div class="day-card">
+              <div class="day-card-top">
+                <div>
+                  <div class="date">9月28日 · 周一</div>
+                  <h3>吉隆坡 → 斗湖 → 仙本那</h3>
+                </div>
+                <span class="sleep">住仙本那</span>
+              </div>
+              <ul>
+                <li>参考低价航班：06:00从吉隆坡起飞，08:50抵达斗湖。</li>
+                <li>斗湖机场乘拼车前往仙本那，约1.5小时。</li>
+                <li>入住仙本那镇上码头附近经济酒店。</li>
+                <li>下午在镇上休息、采购防晒用品及饮用水。</li>
+                <li>确认未来两天跳岛集合地点及天气情况。</li>
+              </ul>
+              <span class="fare">KUL—TWU参考：RM448；拼车约RM35—50</span>
+            </div>
+          </article>
+
+          <article class="day">
+            <div class="day-number">D5</div>
+            <div class="day-card">
+              <div class="day-card-top">
+                <div>
+                  <div class="date">9月29日 · 周二</div>
+                  <h3>敦沙卡兰海洋公园线</h3>
+                </div>
+                <span class="sleep">住仙本那</span>
+              </div>
+              <ul>
+                <li>推荐路线：珍珠岛＋曼达布安＋军舰岛。</li>
+                <li>天气允许时登珍珠岛观景台。</li>
+                <li>下午安排两次浮潜。</li>
+                <li>准备防滑鞋、防晒衣和防水袋。</li>
+                <li>登山是否开放以当天海洋公园规定为准。</li>
+              </ul>
+              <span class="fare">非马来西亚游客参考：约RM257/人</span>
+            </div>
+          </article>
+
+          <article class="day">
+            <div class="day-number">D6</div>
+            <div class="day-card">
+              <div class="day-card-top">
+                <div>
+                  <div class="date">9月30日 · 周三</div>
+                  <h3>马达京＋汀巴汀巴跳岛</h3>
+                </div>
+                <span class="sleep">住仙本那</span>
+              </div>
+              <ul>
+                <li>推荐马达京、汀巴汀巴及附近岛屿浮潜线。</li>
+                <li>这条路线以海水颜色、沙洲和浮潜体验为主。</li>
+                <li>如果更想看水屋，可替换为马布岛＋卡帕莱。</li>
+                <li>晚上整理行李，提前预约次日清晨机场拼车。</li>
+              </ul>
+              <span class="fare">参考：约RM200/人，部分上岛费另付</span>
+            </div>
+          </article>
+
+          <article class="day">
+            <div class="day-number">D7</div>
+            <div class="day-card">
+              <div class="day-card-top">
+                <div>
+                  <div class="date">10月1日 · 周四</div>
+                  <h3>仙本那 → 斗湖 → 亚庇</h3>
+                </div>
+                <span class="sleep">住亚庇</span>
+              </div>
+              <ul>
+                <li>约05:15—05:30从仙本那出发前往斗湖机场。</li>
+                <li>参考航班：09:00—09:45斗湖直飞亚庇。</li>
+                <li>抵达后入住加雅街或亚庇市中心。</li>
+                <li>下午游览水上清真寺外围、加雅街及海鲜市场。</li>
+                <li>傍晚前往丹绒亚路看日落。</li>
+              </ul>
+              <span class="fare">TWU—BKI参考：RM144</span>
+            </div>
+          </article>
+
+          <article class="day">
+            <div class="day-number">D8</div>
+            <div class="day-card">
+              <div class="day-card-top">
+                <div>
+                  <div class="date">10月2日 · 周五</div>
+                  <h3>亚庇自助海岛一日</h3>
+                </div>
+                <span class="sleep">住亚庇</span>
+              </div>
+              <ul>
+                <li>自行前往Jesselton Point码头购买船票。</li>
+                <li>经济选择：沙比岛＋马穆迪岛，或只选一个岛。</li>
+                <li>现场租救生衣和浮潜装备，避免购买高价一日团。</li>
+                <li>国际成人公园门票目前为RM25/天。</li>
+                <li>下午返回市区，晚上吃肉骨茶或海鲜。</li>
+              </ul>
+              <span class="fare">船票＋门票＋装备目标：RM90—140/人</span>
+            </div>
+          </article>
+
+          <article class="day">
+            <div class="day-number">D9</div>
+            <div class="day-card">
+              <div class="day-card-top">
+                <div>
+                  <div class="date">10月3日 · 周六</div>
+                  <h3>亚庇 → 国内</h3>
+                </div>
+                <span class="sleep">行程结束</span>
+              </div>
+              <ul>
+                <li>优先选择亚庇直飞广州的航班。</li>
+                <li>如果前往深圳，可比较广州落地后转城际交通。</li>
+                <li>香港旅客同时比较亚庇—香港及亚庇—广州。</li>
+                <li>若直飞比中转贵不超过约¥400，建议选择直飞。</li>
+              </ul>
+              <span class="fare">BKI—CAN当前价格快照：约RM662</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="budget" class="budget-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Budget Calculator</div>
+          <h2>可修改预算计算器</h2>
+          <p>
+            默认按2人同行、1马币约等于1.657元人民币估算。
+            输入框中的价格均可自行修改。
+          </p>
+        </div>
+
+        <div class="budget-layout">
+          <div class="calculator">
+            <h3>修改参数</h3>
+
+            <div class="fields">
+              <div class="field">
+                <label>旅行人数</label>
+                <div class="field-row">
+                  <input id="people" type="number" min="1" value="2" />
+                  <span class="unit">人</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>马币兑人民币汇率</label>
+                <div class="field-row">
+                  <input id="rate" type="number" min="0" step="0.001" value="1.657" />
+                  <span class="unit">CNY/MYR</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>国内→吉隆坡机票/人</label>
+                <div class="field-row">
+                  <input class="cny-person" type="number" value="900" />
+                  <span class="unit">人民币</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>亚庇→国内机票/人</label>
+                <div class="field-row">
+                  <input class="cny-person" type="number" value="1097" />
+                  <span class="unit">人民币</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>全部托运行李/人</label>
+                <div class="field-row">
+                  <input class="cny-person" type="number" value="500" />
+                  <span class="unit">人民币</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>9天餐饮/人</label>
+                <div class="field-row">
+                  <input class="cny-person" type="number" value="800" />
+                  <span class="unit">人民币</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>保险及电话卡/人</label>
+                <div class="field-row">
+                  <input class="cny-person" type="number" value="150" />
+                  <span class="unit">人民币</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>8晚住宿总价</label>
+                <div class="field-row">
+                  <input id="hotelTotal" type="number" value="1700" />
+                  <span class="unit">人民币/全员</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>吉隆坡→斗湖/人</label>
+                <div class="field-row">
+                  <input class="myr-person" type="number" value="448" />
+                  <span class="unit">马币</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>斗湖→亚庇/人</label>
+                <div class="field-row">
+                  <input class="myr-person" type="number" value="144" />
+                  <span class="unit">马币</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>KLIA—马六甲往返/人</label>
+                <div class="field-row">
+                  <input class="myr-person" type="number" value="70" />
+                  <span class="unit">马币</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>斗湖—仙本那往返/人</label>
+                <div class="field-row">
+                  <input class="myr-person" type="number" value="90" />
+                  <span class="unit">马币</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>仙本那两日跳岛/人</label>
+                <div class="field-row">
+                  <input class="myr-person" type="number" value="457" />
+                  <span class="unit">马币</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>亚庇海岛游/人</label>
+                <div class="field-row">
+                  <input class="myr-person" type="number" value="120" />
+                  <span class="unit">马币</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>市内交通及杂费/人</label>
+                <div class="field-row">
+                  <input class="myr-person" type="number" value="100" />
+                  <span class="unit">马币</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>购物预算/人</label>
+                <div class="field-row">
+                  <input class="cny-person" type="number" value="0" />
+                  <span class="unit">人民币</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="small">
+              注：住宿总价默认按一间双人房计算。3人或4人同行时，
+              请根据实际房间数量修改住宿总价。
+            </p>
+          </div>
+
+          <aside class="budget-result">
+            <div class="result-head">
+              <div class="result-label">预计全员总费用</div>
+              <div class="result-total" id="grandTotal">¥0</div>
+              <div id="perPersonTop">人均 ¥0</div>
+            </div>
+
+            <div class="result-body">
+              <div class="result-line">
+                <span>人民币计价项目</span>
+                <strong id="cnyResult">¥0</strong>
+              </div>
+
+              <div class="result-line">
+                <span>马币计价项目折算</span>
+                <strong id="myrResult">¥0</strong>
+              </div>
+
+              <div class="result-line">
+                <span>住宿总费用</span>
+                <strong id="hotelResult">¥0</strong>
+              </div>
+
+              <div class="result-line">
+                <span>最终人均</span>
+                <strong id="perPersonResult">¥0</strong>
+              </div>
+
+              <div class="safe-budget">
+                建议准备的安全预算：
+                <strong id="safeResult">¥0/人</strong>
+                <div class="small">在人均计算结果上增加约8%机动资金</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Saving Tips</div>
+          <h2>这套方案如何省钱</h2>
+        </div>
+
+        <div class="tips-grid">
+          <div class="tip">
+            <div>✈️</div>
+            <strong>采用开口航线</strong>
+            <p>吉隆坡入境、亚庇离境，不必返回吉隆坡乘国际航班。</p>
+          </div>
+
+          <div class="tip">
+            <div>🚌</div>
+            <strong>机场直达马六甲</strong>
+            <p>不进入吉隆坡市区，减少机场铁路和一晚市区住宿。</p>
+          </div>
+
+          <div class="tip">
+            <div>🏝️</div>
+            <strong>住仙本那镇上</strong>
+            <p>不住水屋度假村，选择镇上酒店加两天拼船跳岛。</p>
+          </div>
+
+          <div class="tip">
+            <div>⛴️</div>
+            <strong>亚庇自行买船票</strong>
+            <p>东姑阿都拉曼公园可从码头自行购买往返船票。</p>
+          </div>
+
+          <div class="tip">
+            <div>🧳</div>
+            <strong>控制托运行李</strong>
+            <p>轻装出行，避免每一段廉航都购买过多行李额度。</p>
+          </div>
+
+          <div class="tip">
+            <div>🏨</div>
+            <strong>住宿靠近交通点</strong>
+            <p>选择鸡场街、仙本那码头和亚庇市中心，减少打车。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" style="background:#fff">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Booking Checklist</div>
+          <h2>预订顺序与价格线</h2>
+          <p>优先锁定首尾国际航班，再购买马来西亚境内航班。</p>
+        </div>
+
+        <div class="checklist">
+          <div class="check">
+            <div class="check-icon">1</div>
+            <div>
+              <b>国内 → 吉隆坡</b>
+              单程含税目标价约¥700—1,100；优先直飞。
+            </div>
+          </div>
+
+          <div class="check">
+            <div class="check-icon">2</div>
+            <div>
+              <b>亚庇 → 国内</b>
+              10月3日优先直飞广州，含税目标约¥1,000—1,400。
+            </div>
+          </div>
+
+          <div class="check">
+            <div class="check-icon">3</div>
+            <div>
+              <b>吉隆坡 → 斗湖</b>
+              当前参考RM448，最好选择9月28日早班直飞。
+            </div>
+          </div>
+
+          <div class="check">
+            <div class="check-icon">4</div>
+            <div>
+              <b>斗湖 → 亚庇</b>
+              当前参考RM144，选择10月1日09:00左右航班。
+            </div>
+          </div>
+
+          <div class="check">
+            <div class="check-icon">5</div>
+            <div>
+              <b>可取消住宿</b>
+              先订可免费取消房型，避免机票变化造成损失。
+            </div>
+          </div>
+
+          <div class="check">
+            <div class="check-icon">6</div>
+            <div>
+              <b>最后预订跳岛</b>
+              选择有资质、有救生设备且明确包含项目的经营者。
+            </div>
+          </div>
+        </div>
+
+        <div class="notice" style="margin-top:24px">
+          <strong>入境提醒：</strong>
+          中国普通护照游客每次免签停留不超过30天；
+          护照入境时需有至少6个月有效期。MDAC应在抵达前3天内填写，
+          请只使用马来西亚移民局官方页面。
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-primary" onclick="window.print()">
+            打印或导出PDF
+          </button>
+          <button class="btn btn-secondary" onclick="resetBudget()" style="border:1px solid #dce8ea">
+            恢复默认预算
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <h3>资料来源与使用说明</h3>
+      <p>
+        机票、巴士、住宿和旅行团价格会实时变化，页面中的价格为
+        2026年8月查询时的参考快照，不等于最终成交价格。
+      </p>
+
+      <ol class="source-list">
+        <li>
+          中国政府网｜2026年节假日安排：
+          <a href="https://big5.www.gov.cn/gate/big5/www.gov.cn/gongbao/2025/issue_12406/202511/content_7048922.html"
+            target="_blank" rel="noopener">
+            gov.cn
+          </a>
+        </li>
+        <li>
+          AirAsia｜吉隆坡—斗湖票价：
+          <a href="https://www.airasia.com/flights/from-kuala-lumpur-kul-to-tawau-twu/" target="_blank" rel="noopener">
+            airasia.com
+          </a>
+        </li>
+        <li>
+          AirAsia｜斗湖—亚庇票价：
+          <a href="https://www.airasia.com/flights/from-tawau-twu-to-kota-kinabalu-bki/" target="_blank" rel="noopener">
+            airasia.com
+          </a>
+        </li>
+        <li>
+          AirAsia｜亚庇—广州票价：
+          <a href="https://www.airasia.com/flights/from-kota-kinabalu-bki-to-guangzhou-can/" target="_blank"
+            rel="noopener">
+            airasia.com
+          </a>
+        </li>
+        <li>
+          马六甲官方旅游网站｜鸡场街：
+          <a href="https://www.visitmelaka.com.my/index.php/culture-heritagemenu/heritage/46-jonker-walk"
+            target="_blank" rel="noopener">
+            visitmelaka.com.my
+          </a>
+        </li>
+        <li>
+          Sabah Parks｜东姑阿都拉曼公园：
+          <a href="https://sabahparks.org.my/tunku-abdul-rahman-park" target="_blank" rel="noopener">
+            sabahparks.org.my
+          </a>
+        </li>
+        <li>
+          马来西亚移民局｜MDAC：
+          <a href="https://imigresen-online.imi.gov.my/mdac/main" target="_blank" rel="noopener">
+            imigresen-online.imi.gov.my
+          </a>
+        </li>
+        <li>
+          马来西亚驻华使馆｜中马互免签证信息：
+          <a href="https://www.kln.gov.my/en_US/web/chn_beijing/requirement_foreigner" target="_blank" rel="noopener">
+            kln.gov.my
+          </a>
+        </li>
+      </ol>
+    </div>
+  </footer>
+
+  <script>
+    const defaultValues = [];
+
+    function formatMoney(value) {
+      return "¥" + Math.round(value).toLocaleString("zh-CN");
+    }
+
+    function getNumber(element) {
+      return Number(element.value) || 0;
+    }
+
+    function calculateBudget() {
+      const people = Math.max(1, getNumber(document.getElementById("people")));
+      const rate = getNumber(document.getElementById("rate"));
+      const hotelTotal = getNumber(document.getElementById("hotelTotal"));
+
+      let cnyPerPerson = 0;
+      document.querySelectorAll(".cny-person").forEach(input => {
+        cnyPerPerson += getNumber(input);
+      });
+
+      let myrPerPerson = 0;
+      document.querySelectorAll(".myr-person").forEach(input => {
+        myrPerPerson += getNumber(input);
+      });
+
+      const cnyAll = cnyPerPerson * people;
+      const myrConvertedAll = myrPerPerson * rate * people;
+      const grandTotal = cnyAll + myrConvertedAll + hotelTotal;
+      const perPerson = grandTotal / people;
+      const safePerPerson = perPerson * 1.08;
+
+      document.getElementById("grandTotal").textContent =
+        formatMoney(grandTotal);
+
+      document.getElementById("perPersonTop").textContent =
+        "人均 " + formatMoney(perPerson);
+
+      document.getElementById("cnyResult").textContent =
+        formatMoney(cnyAll);
+
+      document.getElementById("myrResult").textContent =
+        formatMoney(myrConvertedAll);
+
+      document.getElementById("hotelResult").textContent =
+        formatMoney(hotelTotal);
+
+      document.getElementById("perPersonResult").textContent =
+        formatMoney(perPerson);
+
+      document.getElementById("safeResult").textContent =
+        formatMoney(safePerPerson) + "/人";
+    }
+
+    function saveDefaults() {
+      document.querySelectorAll("#budget input").forEach(input => {
+        defaultValues.push({
+          element: input,
+          value: input.value
+        });
+      });
+    }
+
+    function resetBudget() {
+      defaultValues.forEach(item => {
+        item.element.value = item.value;
+      });
+      calculateBudget();
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      saveDefaults();
+      calculateBudget();
+
+      document.querySelectorAll("#budget input").forEach(input => {
+        input.addEventListener("input", calculateBudget);
+      });
+    });
+  </script>
+</body>
+
+</html>
